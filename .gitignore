@@ -1,0 +1,34 @@
+# Research papers / reading material (kept locally / on Drive, not in git)
+files/
+*.pdf
+
+# Datasets & model artifacts (too large for git)
+data/
+datasets/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+runs/
+wandb/
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+kaggle.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
