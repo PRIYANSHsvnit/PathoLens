@@ -1,0 +1,23 @@
+# Core deep learning (install the CUDA build of torch from https://pytorch.org if you have a GPU)
+torch>=2.2
+torchvision>=0.17
+timm>=1.0                       # pretrained CNN & ViT backbones
+segmentation-models-pytorch>=0.3 # U-Net & friends with pretrained encoders
+
+# Data & augmentation
+numpy
+pandas
+opencv-python
+albumentations>=1.4
+pillow
+
+# Metrics & visualisation
+scikit-learn
+torchmetrics
+matplotlib
+seaborn
+grad-cam                        # Grad-CAM explainability (pytorch-grad-cam)
+
+# Utilities
+tqdm
+jupyter
